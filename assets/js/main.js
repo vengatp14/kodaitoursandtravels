@@ -477,3 +477,75 @@ document.addEventListener("DOMContentLoaded", function () {
       }
     });
   });
+
+  document.addEventListener('DOMContentLoaded', function () {
+
+  function handleFormSubmit(formId, buttonText) {
+    const form = document.getElementById(formId);
+    if (!form) return;
+
+    form.addEventListener('submit', async function (e) {
+      e.preventDefault();
+
+      const btn = form.querySelector('button[type="submit"]');
+      const originalHTML = btn.innerHTML;
+      btn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Sending...';
+      btn.disabled = true;
+
+      // Remove redirect so Web3Forms doesn't redirect
+      const redirectField = form.querySelector('input[name="redirect_url"]');
+      if (redirectField) redirectField.remove();
+
+      try {
+        const formData = new FormData(form);
+        const response = await fetch('https://api.web3forms.com/submit', {
+          method: 'POST',
+          body: formData
+        });
+
+        const result = await response.json();
+
+        if (result.success) {
+          // Hide the submit button area
+          btn.closest('.col-12').style.display = 'none';
+
+          // Insert success message after the last form row
+          const successMsg = document.createElement('div');
+          successMsg.className = 'col-12';
+          successMsg.innerHTML = `
+            <div style="
+              text-align:center;
+              padding:24px 16px;
+              background:rgba(34,197,94,0.08);
+              border:1px solid rgba(34,197,94,0.3);
+              border-radius:12px;
+              margin-top:8px;
+            ">
+              <div style="font-size:48px;margin-bottom:10px">✅</div>
+              <div style="font-weight:700;font-size:16px;color:#22c55e;margin-bottom:6px">
+                ${buttonText}
+              </div>
+              <div style="font-size:13px;color:var(--text-muted)">
+                We'll get back to you within 2 hours.
+              </div>
+            </div>
+          `;
+          form.querySelector('.row').appendChild(successMsg);
+        } else {
+          btn.innerHTML = originalHTML;
+          btn.disabled = false;
+          alert('Something went wrong. Please try again.');
+        }
+
+      } catch (err) {
+        btn.innerHTML = originalHTML;
+        btn.disabled = false;
+        alert('Network error. Please try again.');
+      }
+    });
+  }
+
+  handleFormSubmit('bookForm',  'Booking Request Sent!');
+  handleFormSubmit('contactForm', 'Message Sent Successfully!');
+
+});

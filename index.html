@@ -13,15 +13,7 @@
 <!-- GLightbox CSS -->
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/glightbox/dist/css/glightbox.min.css"/>
 <link href="assets/css/style.css" rel="stylesheet">
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-BCNJK0WC33"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
 
-  gtag('config', 'G-BCNJK0WC33');
-</script>
 </head>
 <body>
 
@@ -213,8 +205,8 @@
         <li><i class="fas fa-check-circle"></i> Parking Charges & All Taxes Included</li>
       </ul>
 
-      <a href="#booking" class="bg w-100" style="justify-content:center">
-        Book Honeymoon Package
+      <a href="https://wa.me/8667374107?text=Hi%20I%20would%20like%20to%20book%20the%20honeymoon%20package" target="_blank" class="bg w-100" style="justify-content:center">
+        Book Package
       </a>
     </div>
   </div>
@@ -267,7 +259,7 @@
         <li><i class="fas fa-check-circle"></i> Parking Charges & All Taxes Included</li>
       </ul><br><br><br><br>
 
-      <a href="#booking" class="bg w-100" style="justify-content:center">
+      <a href="https://wa.me/8667374107?text=Hi%20I%20would%20like%20to%20book%20the%20Kodaikanal%201%20Night%20/%202%20Days%20Package" target="_blank" class="bg w-100" style="justify-content:center">
         Book Package
       </a>
     </div>
@@ -330,7 +322,7 @@
         <li><i class="fas fa-check-circle"></i> Parking Charges & All Taxes Included</li>
       </ul><br><br>
 
-      <a href="#booking" class="bg w-100" style="justify-content:center">
+      <a href="https://wa.me/8667374107?text=Hi%20I%20would%20like%20to%20book%20the%202%20Nights%20/%203%20Days%20Tour%20Package" target="_blank" class="bg w-100" style="justify-content:center">
         Book Package
       </a>
     </div>
@@ -389,7 +381,7 @@
         <li><i class="fas fa-check-circle"></i> Parking Charges & All Taxes Included</li>
       </ul><br>
 
-      <a href="#booking" class="bg w-100" style="justify-content:center">
+      <a href="https://wa.me/8667374107?text=Hi%20I%20would%20like%20to%20book%20the%203%20Nights%20/%204%20Days%20Tour%20Package" target="_blank" class="bg w-100" style="justify-content:center">
         Book Package
       </a>
     </div>
@@ -507,7 +499,7 @@
             <li><i class="fas fa-check py"></i> Peaceful & Scenic Location</li>
           </ul>
 
-          <a href="#booking" class="bg w-100 mt-3" style="justify-content:center">
+          <a href="https://wa.me/8667374107?text=Hi%20I%20would%20like%20to%20book%20the%203%20BHK%20Stay" target="_blank" class="bg w-100 mt-3" style="justify-content:center">
             Book 3 BHK Stay
           </a>
 
@@ -585,7 +577,7 @@
             <li><i class="fas fa-check py"></i> Premium & Comfortable Stay</li>
           </ul>
 
-          <a href="#booking" class="bg w-100 mt-3" style="justify-content:center">
+          <a href="https://wa.me/8667374107?text=Hi%20I%20would%20like%20to%20book%20the%206%20BHK%20Villa" target="_blank" class="bg w-100 mt-3" style="justify-content:center">
             Book 6 BHK Villa
           </a>
 
@@ -731,6 +723,7 @@
 </section>
 
 <!-- BOOKING FORM -->
+<!-- BOOKING FORM -->
 <section id="booking" class="ks" style="padding-top:0">
   <div class="container-xl px-4">
     <div class="row g-5 align-items-center">
@@ -739,26 +732,82 @@
         <h2 class="stit">Start Your<br><span style="color:var(--gold)">Kodai Adventure</span></h2>
         <div class="sdiv l"></div>
         <p style="color:var(--text-muted);font-size:14px;line-height:1.85;margin-bottom:30px">Fill the form and our travel expert will confirm your booking within 2 hours with a full itinerary and payment link.</p>
-        <div class="crow"><div class="cic"><i class="fas fa-phone"></i></div><div><div class="ctit">Call / WhatsApp</div><div class="cval">+91  9488015858 / 8667374107</div></div></div>
+        <div class="crow"><div class="cic"><i class="fas fa-phone"></i></div><div><div class="ctit">Call / WhatsApp</div><div class="cval">+91 9488015858 / 8667374107</div></div></div>
         <div class="crow"><div class="cic"><i class="fas fa-envelope"></i></div><div><div class="ctit">Email</div><div class="cval">Kodaitoursandtravels.mk@gmail.com</div></div></div>
-        <div class="crow"><div class="cic"><i class="fas fa-map-marker-alt"></i></div><div><div class="ctit">Office</div><div class="cval">KODAI TOURSAND TRAVELS SRI AMMAN COMPLEX OBSERVATORY ROAD KODAIKANAL 624103</div></div></div>
+        <div class="crow"><div class="cic"><i class="fas fa-map-marker-alt"></i></div><div><div class="ctit">Office</div><div class="cval">KODAI TOURS AND TRAVELS SRI AMMAN COMPLEX OBSERVATORY ROAD KODAIKANAL 624103</div></div></div>
         <div class="crow"><div class="cic"><i class="fas fa-clock"></i></div><div><div class="ctit">Working Hours</div><div class="cval">Mon–Sun: 7 AM – 10 PM IST</div></div></div>
       </div>
       <div class="col-lg-7 rvr">
         <div class="gc fglass">
           <h3 style="font-size:21px;font-weight:700;margin-bottom:24px">Book Your Experience <span style="color:var(--gold)">🏕️</span></h3>
-          <form id="bookForm">
+          <form id="bookForm" action="https://api.web3forms.com/submit" method="POST">
+
+            <!-- Web3Forms Hidden Fields -->
+            <input type="hidden" name="access_key" value="55c7d3c4-8e28-4745-ba67-b387024c4d20">
+            <input type="hidden" name="subject" value="New Booking Form Submission - Kodai Tours">
+            <input type="hidden" name="redirect_url" value="https://kodaitourandtravels.com/">
+
             <div class="row g-3">
-              <div class="col-sm-6"><label class="flbl">Full Name *</label><input type="text" class="fctrl" placeholder="Your full name" required></div>
-              <div class="col-sm-6"><label class="flbl">Email *</label><input type="email" class="fctrl" placeholder="your@email.com" required></div>
-              <div class="col-sm-6"><label class="flbl">Phone / WhatsApp *</label><input type="tel" class="fctrl" placeholder="+91 XXXXX XXXXX" required></div>
-              <div class="col-sm-6"><label class="flbl">No. of Guests</label><select class="fctrl"><option>1 Person</option><option>2 People</option><option>3–5 People</option><option>6–10 People</option><option>10+ Group</option></select></div>
-              <div class="col-sm-6"><label class="flbl">Package Type</label><select class="fctrl"><option>Mountain View Room</option><option>🔥 Firecamp Night</option><option>Stay + Firecamp Combo</option><option>Trek &amp; Adventure</option><option>Weekend Retreat (3D/2N)</option><option>Family Kodai Special</option><option>Custom Package</option></select></div>
-              <div class="col-sm-6"><label class="flbl">Check-in Date</label><input type="date" class="fctrl"></div>
-              <div class="col-sm-6"><label class="flbl">Check-out Date</label><input type="date" class="fctrl"></div>
-              <div class="col-sm-6"><label class="flbl">Budget Range</label><select class="fctrl"><option>Under ₹5,000</option><option>₹5,000–₹10,000</option><option>₹10,000–₹25,000</option><option>₹25,000+</option></select></div>
-              <div class="col-12"><label class="flbl">Special Requests</label><textarea class="fctrl" rows="3" placeholder="Dietary needs, special occasions, accessibility..."></textarea></div>
-              <div class="col-12"><button type="submit" class="bg w-100" style="justify-content:center;font-size:15px;padding:15px"><i class="fas fa-campground"></i> Confirm My Booking</button></div>
+              <div class="col-sm-6">
+                <label class="flbl">Full Name *</label>
+                <input type="text" class="fctrl" name="full_name" placeholder="Your full name" required>
+              </div>
+              <div class="col-sm-6">
+                <label class="flbl">Email *</label>
+                <input type="email" class="fctrl" name="email" placeholder="your@email.com" required>
+              </div>
+              <div class="col-sm-6">
+                <label class="flbl">Phone / WhatsApp *</label>
+                <input type="tel" class="fctrl" name="phone" placeholder="+91 XXXXX XXXXX" required>
+              </div>
+              <div class="col-sm-6">
+                <label class="flbl">No. of Guests</label>
+                <select class="fctrl" name="guests">
+                  <option>1 Person</option>
+                  <option>2 People</option>
+                  <option>3–5 People</option>
+                  <option>6–10 People</option>
+                  <option>10+ Group</option>
+                </select>
+              </div>
+              <div class="col-sm-6">
+                <label class="flbl">Package Type</label>
+                <select class="fctrl" name="package_type">
+                  <option>Mountain View Room</option>
+                  <option>🔥 Firecamp Night</option>
+                  <option>Stay + Firecamp Combo</option>
+                  <option>Trek &amp; Adventure</option>
+                  <option>Weekend Retreat (3D/2N)</option>
+                  <option>Family Kodai Special</option>
+                  <option>Custom Package</option>
+                </select>
+              </div>
+              <div class="col-sm-6">
+                <label class="flbl">Check-in Date</label>
+                <input type="date" class="fctrl" name="checkin_date">
+              </div>
+              <div class="col-sm-6">
+                <label class="flbl">Check-out Date</label>
+                <input type="date" class="fctrl" name="checkout_date">
+              </div>
+              <div class="col-sm-6">
+                <label class="flbl">Budget Range</label>
+                <select class="fctrl" name="budget_range">
+                  <option>Under ₹5,000</option>
+                  <option>₹5,000–₹10,000</option>
+                  <option>₹10,000–₹25,000</option>
+                  <option>₹25,000+</option>
+                </select>
+              </div>
+              <div class="col-12">
+                <label class="flbl">Special Requests</label>
+                <textarea class="fctrl" rows="3" name="special_requests" placeholder="Dietary needs, special occasions, accessibility..."></textarea>
+              </div>
+              <div class="col-12">
+                <button type="submit" class="bg w-100" style="justify-content:center;font-size:15px;padding:15px">
+                  <i class="fas fa-campground"></i> Confirm My Booking
+                </button>
+              </div>
             </div>
           </form>
         </div>
@@ -779,12 +828,16 @@
       <div class="col-lg-5 rv">
         <div class="gc fglass">
           <h3 style="font-size:19px;font-weight:700;margin-bottom:20px">Send a Message</h3>
-          <form id="contactForm">
+          <form id="contactForm" action="https://api.web3forms.com/submit" method="POST">
+            <input type="hidden" name="access_key" value="55c7d3c4-8e28-4745-ba67-b387024c4d20">
+            <input type="hidden" name="subject" value="New Contact Form Submission">
+            <input type="hidden" name="redirect_url" value="https://kodaitourandtravels.com/">
+          
             <div class="row g-3">
-              <div class="col-12"><label class="flbl">Your Name</label><input type="text" class="fctrl" placeholder="Name" required></div>
-              <div class="col-12"><label class="flbl">Email</label><input type="email" class="fctrl" placeholder="email@example.com" required></div>
-              <div class="col-12"><label class="flbl">Subject</label><input type="text" class="fctrl" placeholder="How can we help?"></div>
-              <div class="col-12"><label class="flbl">Message</label><textarea class="fctrl" rows="4" placeholder="Write your message..." required></textarea></div>
+              <div class="col-12"><label class="flbl">Your Name</label><input type="text" name="name" class="fctrl" placeholder="Name" required></div>
+              <div class="col-12"><label class="flbl">Email</label><input type="email" name="email" class="fctrl" placeholder="email@example.com" required></div>
+              <div class="col-12"><label class="flbl">Subject</label><input type="text" name="subject" class="fctrl" placeholder="How can we help?"></div>
+              <div class="col-12"><label class="flbl">Message</label><textarea name="message" class="fctrl" rows="4" placeholder="Write your message..." required></textarea></div>
               <div class="col-12"><button type="submit" class="bg w-100" style="justify-content:center"><i class="fas fa-paper-plane"></i> Send Message</button></div>
             </div>
           </form>
@@ -792,7 +845,7 @@
       </div>
       <div class="col-lg-7 rv">
         <div class="mapw">
-          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d31508.399!2d77.4667!3d10.2382!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3b076a2ef3f53261%3A0x5f399ea89ef5e19e!2sKodaikanal%2C%20Tamil%20Nadu!5e0!3m2!1sen!2sin!4v1704000000000" allowfullscreen="" loading="lazy"></iframe>
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3389.4819072178298!2d77.49517837426507!3d10.239173668875113!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3b0767d6b165ba21%3A0x8b56a9797fda0cb0!2sKodai%20tours%20and%20travels!5e1!3m2!1sen!2sin!4v1774506752231!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
         </div>
         <div class="row g-3 mt-2">
           <div class="col-6"><div class="gc" style="padding:16px;display:flex;align-items:center;gap:11px"><i class="fas fa-phone" style="color:var(--gold);font-size:18px"></i><div><div style="font-size:11px;color:var(--text-muted)">Call Us</div><div style="font-weight:600;font-size:13.5px">+91 94880 15858</div></div></div></div>
@@ -1037,6 +1090,78 @@ document.addEventListener("DOMContentLoaded", function () {
   }
 
   window.addEventListener("scroll", activateMenu);
+
+});
+
+document.addEventListener('DOMContentLoaded', function () {
+
+  function handleFormSubmit(formId, buttonText) {
+    const form = document.getElementById(formId);
+    if (!form) return;
+
+    form.addEventListener('submit', async function (e) {
+      e.preventDefault();
+
+      const btn = form.querySelector('button[type="submit"]');
+      const originalHTML = btn.innerHTML;
+      btn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Sending...';
+      btn.disabled = true;
+
+      // Remove redirect so Web3Forms doesn't redirect
+      const redirectField = form.querySelector('input[name="redirect_url"]');
+      if (redirectField) redirectField.remove();
+
+      try {
+        const formData = new FormData(form);
+        const response = await fetch('https://api.web3forms.com/submit', {
+          method: 'POST',
+          body: formData
+        });
+
+        const result = await response.json();
+
+        if (result.success) {
+          // Hide the submit button area
+          btn.closest('.col-12').style.display = 'none';
+
+          // Insert success message after the last form row
+          const successMsg = document.createElement('div');
+          successMsg.className = 'col-12';
+          successMsg.innerHTML = `
+            <div style="
+              text-align:center;
+              padding:24px 16px;
+              background:rgba(34,197,94,0.08);
+              border:1px solid rgba(34,197,94,0.3);
+              border-radius:12px;
+              margin-top:8px;
+            ">
+              <div style="font-size:48px;margin-bottom:10px">✅</div>
+              <div style="font-weight:700;font-size:16px;color:#22c55e;margin-bottom:6px">
+                ${buttonText}
+              </div>
+              <div style="font-size:13px;color:var(--text-muted)">
+                We'll get back to you within 2 hours.
+              </div>
+            </div>
+          `;
+          form.querySelector('.row').appendChild(successMsg);
+        } else {
+          btn.innerHTML = originalHTML;
+          btn.disabled = false;
+          alert('Something went wrong. Please try again.');
+        }
+
+      } catch (err) {
+        btn.innerHTML = originalHTML;
+        btn.disabled = false;
+        alert('Network error. Please try again.');
+      }
+    });
+  }
+
+  handleFormSubmit('bookForm',  'Booking Request Sent!');
+  handleFormSubmit('contactForm', 'Message Sent Successfully!');
 
 });
 </script>
